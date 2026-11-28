@@ -14,7 +14,7 @@ const menu = [
     description: "قطعتان من اللحم المشوي مع الجبنة والصوص المميز",
     price: "٣٥ ر.س",
     image:
-  "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&q=85",
+  "https://stock.adobe.com/images/gourmet-double-smash-burger-with-crispy-beef-patties-and-dripping-savory-sauce-on-dark-slate-board/2160533290",
     tag: "اختيار مميز",
   },
   {
