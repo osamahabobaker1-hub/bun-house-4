@@ -1,11 +1,12 @@
 
+
 const menu = [
   {
     name: "برجر كلاسيك",
     description: "لحم بقري طازج، جبنة شيدر، خس وصوص المطعم الخاص",
     price: "٢٥ ر.س",
     image:
-      "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700",
+      "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&q=85",
     tag: "الأكثر طلباً",
   },
   {
@@ -13,7 +14,7 @@ const menu = [
     description: "قطعتان من اللحم المشوي مع الجبنة والصوص المميز",
     price: "٣٥ ر.س",
     image:
-      "https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=700",
+      "https://images.unsplash.com/photo-1550547660-d9450f859349?w=700&q=85",
     tag: "اختيار مميز",
   },
   {
@@ -21,7 +22,7 @@ const menu = [
     description: "دجاج مقرمش مع الخس والجبنة وصوص المايونيز",
     price: "٢٩ ر.س",
     image:
-      "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=700",
+      "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=700&q=85",
     tag: "جديد",
   },
 ];
@@ -62,7 +63,7 @@ export default function Home() {
           className="absolute inset-0 bg-cover bg-center opacity-40"
           style={{
             backgroundImage:
-              "url('https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=1800')",
+              "url('https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=1800&q=85')",
           }}
         />
 
@@ -128,10 +129,10 @@ export default function Home() {
               className="group overflow-hidden rounded-2xl border border-white/10 bg-[#1b1a17] transition hover:-translate-y-2 hover:border-orange-500/50"
             >
               <div className="relative h-64 overflow-hidden">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={item.image}
                   alt={item.name}
+                  loading="lazy"
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-110"
                 />
 
@@ -169,7 +170,9 @@ export default function Home() {
       </section>
 
       <section className="bg-orange-500 px-6 py-16 text-center text-black">
-        <p className="mb-3 font-bold">لأن الوجبات الحلوة تستحق المشاركة</p>
+        <p className="mb-3 font-bold">
+          لأن الوجبات الحلوة تستحق المشاركة
+        </p>
         <h2 className="text-3xl font-black sm:text-4xl">
           اجمع أحبابك واستمتع بمذاقنا!
         </h2>
