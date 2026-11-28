@@ -14,7 +14,7 @@ const menu = [
     description: "قطعتان من اللحم المشوي مع الجبنة والصوص المميز",
     price: "٣٥ ر.س",
     image:
-      "https://images.unsplash.com/photo-1550547660-d9450f859349?w=700&q=85",
+  "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&q=85",
     tag: "اختيار مميز",
   },
   {
@@ -27,7 +27,7 @@ const menu = [
   },
 ];
 
-const whatsappNumber = "967700000000";
+const whatsappNumber = "9660500000000";
 
 export default function Home() {
   return (
