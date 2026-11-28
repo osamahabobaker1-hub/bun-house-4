@@ -3,7 +3,7 @@ const menu = [
   {
     name: "برجر كلاسيك",
     description: "لحم بقري طازج، جبنة شيدر، خس وصوص المطعم الخاص",
-    price: "٣,٠٠٠ ريال",
+    price: "٢٥ ر.س",
     image:
       "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700",
     tag: "الأكثر طلباً",
@@ -11,15 +11,15 @@ const menu = [
   {
     name: "دبل سماش برجر",
     description: "قطعتان من اللحم المشوي مع الجبنة والصوص المميز",
-    price: "٤,٥٠٠ ريال",
+    price: "٣٥ ر.س",
     image:
-  "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700",
+      "https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=700",
     tag: "اختيار مميز",
   },
   {
     name: "برجر الدجاج المقرمش",
     description: "دجاج مقرمش مع الخس والجبنة وصوص المايونيز",
-    price: "٣,٥٠٠ ريال",
+    price: "٢٩ ر.س",
     image:
       "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=700",
     tag: "جديد",
